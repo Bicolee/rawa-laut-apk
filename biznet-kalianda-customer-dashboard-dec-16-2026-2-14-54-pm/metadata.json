@@ -1,0 +1,8 @@
+{
+  "name": "Biznet Kalianda Customer Dashboard",
+  "description": "Dashboard analitik, manajemen data pelanggan, dan invoice Virtual Account untuk Biznet Branch Lampung Selatan Kalianda.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
